@@ -20,3 +20,17 @@ Source: https://thebigbedcompany.com/big-bed-company-standard-sizes
 ## Limitations
 
 Published metric and imperial dimensions are nominal retail equivalents and can differ from exact conversions. Sizes vary by manufacturer and market. Oversized names are not universal standards. The South African Super King (historic) entry is retained as supplied but its historical usage has not been independently verified. This dataset reproduces the supplied chart, not a comprehensive independent survey of every manufacturer. Measure the actual mattress before ordering.
+
+## Dataset availability
+
+This dataset is also available on Kaggle:
+
+[International Bed & Mattress Sizes – UK & Global](https://www.kaggle.com/datasets/thebigbedcompany/international-bed-and-mattress-sizes-uk-and-global)
+
+## Licence and attribution
+
+This dataset is licensed under the [Creative Commons Attribution 4.0 International Licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Suggested attribution: The Big Bed Company – International Bed and Mattress Size Dataset.
+
+Original reference: [Big Bed Sizes and International Bed Size Chart](https://thebigbedcompany.com/big-bed-company-standard-sizes).
